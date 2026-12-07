@@ -203,6 +203,7 @@
 
   $('open-button').addEventListener('click', async () => {
     $('open-button').disabled = true;
+    musicButton.classList.remove('on-welcome');
     if (!music) music = makeMusic();
     if (music && musicButton.hidden) {
       try {
@@ -239,6 +240,7 @@
     letterScene.hidden = true;
     letterScene.classList.remove('entering');
     welcome.hidden = false;
+    musicButton.classList.add('on-welcome');
     $('envelope').classList.remove('is-opening');
     $('open-button').disabled = false;
     window.scrollTo(0, 0);
