@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#071526">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="description" content="Una carta de cumpleaños para Agustín, con todo el amor de Lauti.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Feliz cumpleaños, papá ♥">
+  <meta property="og:description" content="Una carta de Lauti para Agustín.">
+  <title>Para mi papá, Agustín · Feliz cumpleaños</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="night-sky" id="night-sky" aria-hidden="true"></div>
+  <main id="experience">
+    <section class="scene scene-welcome" id="welcome" aria-labelledby="welcome-title">
+      <div class="welcome-content">
+        <p class="eyebrow">Una carta para vos</p>
+        <h1 id="welcome-title">Feliz cumpleaños, papá<span class="gold-dot">.</span></h1>
+        <p class="welcome-quote">“La distancia no cambia lo importante que sos para mí.”</p>
+        <div class="envelope-stage" aria-hidden="true">
+          <div class="envelope" id="envelope">
+            <div class="envelope-back"></div>
+            <div class="envelope-letter"><span>Para papá</span></div>
+            <div class="envelope-front"></div>
+            <div class="envelope-flap"></div>
+            <div class="wax-seal"><span>♥</span></div>
+          </div>
+        </div>
+        <button class="button button-primary" id="open-button" type="button">Abrir mi carta</button>
+      </div>
+      <p class="welcome-signature">De Lauti, con todo mi amor</p>
+    </section>
+
+    <section class="scene scene-letter" id="letter-scene" aria-labelledby="letter-title" hidden>
+      <div class="letter-shell">
+        <div class="letter-topline"><span>Para vos, papá</span><span>♥</span></div>
+        <article class="paper">
+          <p class="letter-overline">Una carta desde mi corazón</p>
+          <h2 id="letter-title">Para mi papá, Agustín<span class="gold-dot">.</span></h2>
+          <div class="letter-body" id="letter-body" aria-live="off"></div>
+          <div class="letter-ending" id="letter-ending" hidden>
+            <div class="small-rule" aria-hidden="true"></div>
+            <button class="button button-secondary" id="surprise-button" type="button">Una última cosa...</button>
+          </div>
+        </article>
+        <button class="text-button" id="skip-button" type="button">Mostrar la carta completa</button>
+      </div>
+    </section>
+
+    <section class="scene scene-finale" id="finale" aria-labelledby="finale-title" hidden>
+      <div class="celebration" id="celebration" aria-hidden="true"></div>
+      <div class="finale-content">
+        <p class="eyebrow">Si pudiera elegir otra vez</p>
+        <div class="finale-heart" aria-hidden="true">♥</div>
+        <h2 id="finale-title">Si volviera a nacer y pudiera elegir quién sería mi papá, <em>te elegiría a vos.</em></h2>
+        <div class="finale-rule" aria-hidden="true"></div>
+        <p class="finale-birthday">Feliz cumpleaños, papi.</p>
+        <p class="finale-love">Te amo.</p>
+        <button class="text-button replay-button" id="replay-button" type="button">Volver a vivir la experiencia</button>
+      </div>
+    </section>
+  </main>
+  <button class="music-control" id="music-button" type="button" aria-label="Silenciar música" aria-pressed="true" hidden>
+    <span class="music-icon" aria-hidden="true">♫</span><span id="music-label">Música: sí</span>
+  </button>
+</body>
+</html>
