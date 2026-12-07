@@ -56,6 +56,7 @@ h1{font-size:clamp(2.75rem,7vw,5.5rem);line-height:1.06;letter-spacing:-.045em;f
 .text-button:hover{border-color:currentColor;color:#fff0cf}
 .music-control{position:fixed;z-index:20;right:max(1rem,env(safe-area-inset-right));bottom:max(1rem,env(safe-area-inset-bottom));display:flex;gap:.5rem;align-items:center;background:rgba(6,20,37,.86);color:#f1dfbd;border:1px solid rgba(214,174,106,.55);border-radius:30px;padding:.6rem .85rem;backdrop-filter:blur(8px);font-family:Arial,Helvetica,sans-serif;font-size:.75rem;box-shadow:0 4px 15px rgba(0,0,0,.15)}
 .music-icon{font-size:1.1rem;line-height:1}
+.music-control.on-welcome{top:max(1rem,env(safe-area-inset-top));bottom:auto}
 .scene-finale{display:grid;place-items:center;text-align:center;padding:4rem 1.25rem 6rem;isolation:isolate;overflow:hidden}
 .scene-finale:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at center,rgba(35,67,97,.75),transparent 63%);z-index:-1}
 .finale-content{max-width:800px;position:relative;z-index:2;animation:finale-appear 1.3s ease both}
@@ -77,5 +78,6 @@ h1{font-size:clamp(2.75rem,7vw,5.5rem);line-height:1.06;letter-spacing:-.045em;f
 @keyframes scene-in{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
 .scene-letter.leaving{animation:scene-out .7s ease forwards}
 @media(max-width:600px){.scene-welcome{padding-top:3.5rem}.envelope-stage{height:190px;margin:2.2rem 0 1.3rem}.envelope{width:min(76vw,300px);height:190px}.envelope.is-opening .envelope-letter{transform:translateY(-75px)}.paper{padding-bottom:3rem}.music-control{font-size:.7rem}}
+@media(min-height:681px) and (max-height:800px){.scene-welcome{padding-top:2rem;padding-bottom:2.7rem}.eyebrow{margin-bottom:.8rem}h1{margin-bottom:.9rem}.envelope-stage{height:210px;margin:1.5rem 0 .7rem}.envelope{width:min(76vw,320px);height:200px}.welcome-signature{bottom:.85rem}}
 @media(max-height:680px){.scene-welcome{padding-top:2rem;padding-bottom:3rem}.eyebrow{margin-bottom:.7rem}h1{margin-bottom:.8rem}.envelope-stage{margin:1.2rem 0 .5rem;height:180px}.envelope{width:min(70vw,280px);height:175px}.welcome-signature{bottom:.8rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.star{opacity:var(--opacity)}.confetti{display:none}}
